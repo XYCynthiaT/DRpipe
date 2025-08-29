@@ -1,0 +1,15 @@
+Package: DRpipe
+Type: Package
+Title: Running drug repurposing pipeline leverageing RNA-sequencinf data
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Jane", "Doe",
+      email = "jane@example.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Functions to performing drug repurposing pipleine leveraging RNA-seq data
+License: What license is it under?
+Encoding: UTF-8
+LazyData: true
