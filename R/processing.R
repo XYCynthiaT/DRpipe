@@ -25,10 +25,10 @@ clean_table <- function(x, gene_key = "X", logFC_key = "avg_log2FC", logFC_cutof
     if (!is.character(logFC_key) || length(logFC_key) != 1) {
         stop("`logFC_key` must be a character string of length 1.", call. = FALSE)
     }
-    if (!is.character(pval_key) || length(pval_key) != 1) {
+    if (!is.null(pval_key) && (!is.character(pval_key) || length(pval_key) != 1)) {
         stop("`pval_key` must be a character string of length 1.", call. = FALSE)
     }
-    if (!is.null(gene_key) && !is.character(gene_key) || length(gene_key) != 1) {
+    if (!is.character(gene_key) && !is.character(gene_key) || length(gene_key) != 1) {
         stop("`gene_key` must be a character string of length 1 or NULL.", call. = FALSE)
     }
 
